@@ -1,0 +1,23 @@
+/* Skyhook Archipelago fills the desktop window; the canvas is the game. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #2e6fc2;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#sky {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  touch-action: none;
+}
+noscript {
+  position: fixed;
+  inset: 40% 10%;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+}
